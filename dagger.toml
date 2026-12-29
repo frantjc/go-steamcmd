@@ -22,7 +22,7 @@ module = "dang-sdk"
 
 [modules.go-steamcmd-dev]
 main = true
-source = ".dagger/modules/go-steamcmd-dev"
+source = ".dagger"
 
-[sdks.dang.scopes.".dagger/modules/go-steamcmd-dev"]
+[sdks.dang.scopes.".dagger"]
 is-module = true
