@@ -1,0 +1,21 @@
+"""
+Project-specific additions to the official modules.
+"""
+type GoSteamcmdDev {
+  """
+  The Go toolchain for the go module, for the newest patch of the Go series
+  that go.mod's go directive names, as the go module picks it, with the 32-bit C runtime that steamcmd, a 32-bit Linux
+  binary, needs to run in tests.
+  """
+  pub goContainer(ws: Workspace!): Container! {
+    let goMod = ws.file("go.mod").contents
+    let version = goMod.match(`(?m)^go\s+(\d+\.\d+)`).captures[0] ?? ""
+    if (version == "") {
+      raise "parse go directive from go.mod"
+    }
+    container
+      .from(`golang:${version}`)
+      .withExec(["apt-get", "update"])
+      .withExec(["apt-get", "install", "-y", "--no-install-recommends", "lib32gcc-s1"])
+  }
+}

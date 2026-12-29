@@ -1,15 +1,14 @@
 # IDE
 .idea/
-.vscode/
 
 # macOS
 .DS_Store
 
-# go
-vendor/
+# mise
+.mise/
 
 # steamcmd
 bin/
 Frameworks
 
-hack/
+.env

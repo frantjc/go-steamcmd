@@ -1,0 +1,28 @@
+[modules.go]
+source = "github.com/frantjc/daggerverse/go@d0e7ae08145284206d0a929c52171512abd17ca8"
+
+[modules.go.settings]
+gitignore = true
+container = "dag://#GoSteamcmdDev.goContainer"
+
+[modules.mise]
+source = "github.com/frantjc/daggerverse/mise@d0e7ae08145284206d0a929c52171512abd17ca8"
+
+[modules.mise.settings]
+gitignore = true
+
+[modules.trivy]
+source = "github.com/frantjc/daggerverse/trivy@d0e7ae08145284206d0a929c52171512abd17ca8"
+
+[modules.dang-sdk]
+source = "dagger.io/sdk/dang"
+
+[sdks.dang]
+module = "dang-sdk"
+
+[modules.go-steamcmd-dev]
+main = true
+source = ".dagger/modules/go-steamcmd-dev"
+
+[sdks.dang.scopes.".dagger/modules/go-steamcmd-dev"]
+is-module = true
