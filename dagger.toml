@@ -1,18 +1,18 @@
 [modules.go]
-source = "github.com/frantjc/daggerverse/go@d0e7ae08145284206d0a929c52171512abd17ca8"
+source = "github.com/frantjc/daggerverse/go@656c0f9ade9790cf6d1733d516ac88eeae2dc5ba"
 
 [modules.go.settings]
 gitignore = true
 container = "dag://#GoSteamcmdDev.goContainer"
 
 [modules.mise]
-source = "github.com/frantjc/daggerverse/mise@d0e7ae08145284206d0a929c52171512abd17ca8"
+source = "github.com/frantjc/daggerverse/mise@656c0f9ade9790cf6d1733d516ac88eeae2dc5ba"
 
 [modules.mise.settings]
 gitignore = true
 
 [modules.trivy]
-source = "github.com/frantjc/daggerverse/trivy@d0e7ae08145284206d0a929c52171512abd17ca8"
+source = "github.com/frantjc/daggerverse/trivy@656c0f9ade9790cf6d1733d516ac88eeae2dc5ba"
 
 [modules.dang-sdk]
 source = "dagger.io/sdk/dang"
